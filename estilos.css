@@ -1,0 +1,21 @@
+body {
+  background-color: lightyellow;
+  color: darkblue;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: orange;
+}
+
+h2 {
+  color: green;
+}
+
+p {
+  font-size: 16px;
+}
+
+li {
+  color: brown;
+}
